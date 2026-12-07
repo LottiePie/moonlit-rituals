@@ -84,3 +84,6 @@ body:after{content:"☿  ⚚  ☾  ✶  ✷  ♁  ⚝  ✦   \A   ✧  ☉  ❈ 
   .metric-tile{padding:14px 8px}
   .nav-btn,.btn,.ghost,.tab,.weekbar button,.list-item,.switchline{min-height:44px}
 }
+
+/* Visible feedback for Supabase email login */
+.cloud-status{margin:14px 0;padding:13px 15px;border:1px solid rgba(228,186,118,.56);border-radius:12px;background:rgba(15,47,40,.88);color:#f4dbae;font-size:12px;line-height:1.55;overflow-wrap:anywhere}
