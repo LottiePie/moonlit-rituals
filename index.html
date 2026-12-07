@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142720"><meta name="description" content="Moonlit Rituals — личный гримуар уходовых ритуалов">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><title>Moonlit Rituals — Гримуар красоты</title>
+</head>
+<body>
+  <div id="intro" class="intro" aria-label="Вступление"><div class="intro-book"><div class="intro-moon">☾</div><div class="brand-serif">Moonlit Rituals</div><div class="smallcaps">THE ENCHANTED BEAUTY GRIMOIRE</div></div><button id="skip-intro" class="ghost intro-skip">Пропустить ✦</button></div>
+  <div class="app-shell" id="shell">
+    <aside class="sidebar">
+      <button class="logo" data-route="home" aria-label="На главную"><span class="logo-mark">☾</span><span><strong>Moonlit Rituals</strong><small>ENCHANTED GRIMOIRE</small></span></button>
+      <div class="side-label">ТВОЙ МИР</div><nav id="desktop-nav"></nav>
+      <div class="sidebar-foot"><div class="moon-orbit">☽ <span>✦</span> ☾</div><p>Забота о себе — тоже магия.</p></div>
+    </aside>
+    <main class="main" id="main"><div class="loading">Раскрываем страницы гримуара…</div></main>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Основное меню"></nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
